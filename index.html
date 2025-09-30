@@ -1,52 +1,153 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Entrainement</title>
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrainement</title>
+  <!-- Google Fonts Roboto -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: #222;
+      color: #fff;
+    }
+
+    .site-title {
+      font-size: 24px;
+    }
+
+    .nav-list {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-item a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .nav-item a:hover {
+      color: #ff6600;
+    }
+
+    .section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: 20px auto;
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #c0392b;
+    }
+
+    .profile-img {
+      display: block;
+      margin: 20px auto;
+      width: 150px;
+      border-radius: 50%;
+      border: 3px solid #c0392b;
+    }
+
+    .work-video {
+      display: block;
+      margin: 20px auto;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+    }
+
+    .contact-list {
+      list-style: none;
+      text-align: center;
+      padding: 0;
+    }
+
+    .contact-list li {
+      margin: 10px 0;
+    }
+
+    .contact-list a {
+      color: #c0392b;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .contact-list a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #222;
+      color: #fff;
+      border-top: 3px solid #c0392b;
+    }
+  </style>
 </head>
 <body>
-    <header class="header">
-    <h1 class="site-title"> Entrainement</h1>
+  <header class="header">
+    <h1 class="site-title">Entrainement</h1>
     <nav class="navbar">
-        <ul class="nav-list">
-            <li class="nav-item"><a href="#accueil">Accuil</a></li>
-            <li class="nav-item"><a href="#about">A propos</a></li>
-            <li class="nav-item"><a href="#work">Travail</a></li>
-            <li class="nav-item"><a href="fichier/avit.cv.pdf"download="Mon cv. pdf">cv</a></li>
-            <li class="nav-item"><a href="#contact">contact</a></li>
-        </ul>
+      <ul class="nav-list">
+        <li class="nav-item"><a href="#accueil">Accueil</a></li>
+        <li class="nav-item"><a href="#about">À propos</a></li>
+        <li class="nav-item"><a href="#work">Travail</a></li>
+        <li class="nav-item"><a href="fichier/avit_cv.pdf" download="Mon_cv.pdf">CV</a></li>
+        <li class="nav-item"><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
-    </header>
-<section id="accuil".class="hero">
-    <img src="logo.jpg" alt="photo de profile-img">
-    <h2 class="section-title">Bienvenue sur mon site d'entrainement</h2>
-    <p class="intro-text"> Je suis Avit le developpeur web</p>
+  </header>
 
-</section>
-  <section id="about">
-    <h2> A propos</h2>
-    <p>Je m’appelle Avit, je suis développeur web en formation chez GomyCode.
-Passionné par le numérique et les nouvelles technologies, j’apprends à créer des sites modernes, interactifs et accessibles.
-Mon objectif est de développer mes compétences en HTML, CSS et JavaScript afin de réaliser des projets professionnels et d’apporter des solutions innovantes aux entreprises et aux utilisateurs.</p>
-  </section>  
-  <section id="work">
-    <h2>Travail</h2>
-    <p>En tant que développeur web en formation, je réalise différents projets pratiques afin de renforcer mes compétences.
-Mon travail consiste à créer des sites web modernes, clairs et accessibles, tout en respectant les bonnes pratiques du développement.
-Je m’exerce notamment sur la mise en page avec HTML & CSS, l’interactivité avec JavaScript et la gestion de projets web.</p>
-    <video src="video/WhatsApp Vidéo 2025-09-27 à 13.50.25_4cef3703.mp4" controls width="600" heigth="400" autoplay loop></video>
+  <section id="accueil" class="hero section">
+    <img src="logo.jpg" alt="logo.jpg" class="profile-img">
+    <h2 class="section-title">Bienvenue sur mon site d'entraînement</h2>
+    <p class="intro-text">Je suis Avit, le développeur web</p>
   </section>
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Vous pouvez me contacter via les liens suivants</p>
-    <ul>
-        <li><a href="https://wa.me/2250787901284">lien WhatsApp</a></li>
-        <li><a href="malito:affatondji.avit@gmail.com"></a></li>
+
+  <section id="about" class="section about">
+    <h2 class="section-title">À propos</h2>
+    <p>Je m’appelle Avit, je suis développeur web en formation chez GomyCode. Passionné par le numérique et les nouvelles technologies, j’apprends à créer des sites modernes, interactifs et accessibles. Mon objectif est de développer mes compétences en HTML, CSS et JavaScript afin de réaliser des projets professionnels et d’apporter des solutions innovantes aux entreprises et aux utilisateurs.</p>
+  </section>  
+
+  <section id="work" class="section work">
+    <h2 class="section-title">Travail</h2>
+    <p>En tant que développeur web en formation, je réalise différents projets pratiques afin de renforcer mes compétences. Mon travail consiste à créer des sites web modernes, clairs et accessibles, tout en respectant les bonnes pratiques du développement. Je m’exerce notamment sur la mise en page avec HTML & CSS, l’interactivité avec JavaScript et la gestion de projets web.</p>
+<video src="video/WhatsApp_Video_2025-09-27.mp4" controls width="600" height="400" class="work-video"></video>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2 class="section-title">Contact</h2>
+    <p>Vous pouvez me contacter via les liens suivants :</p>
+    <ul class="contact-list">
+      <li><a href="https://wa.me/2250787901284">WhatsApp</a></li>
+      <li><a href="mailto:affatondji.avit@gmail.com">Email</a></li>
     </ul>
-</section>
-<footer>
+  </section>
+
+  <footer class="footer">
     <p>2025 Avit. Tous droits réservés</p>
+  </footer>
 </body>
 </html>
